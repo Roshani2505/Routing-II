@@ -1,0 +1,24 @@
+.page {
+  padding: 20px;
+}
+
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-top: 10px;
+}
+
+.todo-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.error {
+  color: red;
+}
